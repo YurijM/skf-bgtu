@@ -79,7 +79,7 @@
 		</li>
 		<li>
 			<?= Html::anchor(
-				$dir_docs . 'samoobsledovanie2024.pdf',
+				$dir_docs . 'samoobsledovanie2025.pdf',
 				'Отчет о результатах самообследования 2025',
 				['target' => '_blank']
 			) ?>
