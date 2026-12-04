@@ -1,150 +1,101 @@
-<div class="row">
+<div class="licensing row">
 	<h2 class="text-center"><?= $page_title ?></h2>
 
-	<div class="table-responsive">
-		<table class="table table-bordered table-condensed">
-			<tr>
-				<th>Код специальности, направления подготовки</th>
-				<th>Наименование профессии, специальности, направления подготовки</th>
-				<th>Учебный план</th>
-				<th>Описание образовательной программы</th>
-				<th>Рабочие программы дисциплин, ГИА, практик</th>
-				<th>Фонд оценочных средств</th>
-				<th>Календарный учебный график</th>
-			</tr>
-			<tr>
-				<td class="text-center" style="vertical-align: middle">46.01.03</td>
-				<td style="vertical-align: middle">Делопроизводитель</td>
-				<td class="text-center" style="vertical-align: middle">
-					<?= Html::anchor(
-						$dir_docs_education . 'up_46.01.03.pdf',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 02.02.2023 11:27
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> pdf',
-						['class' => 'btn btn-sm btn-info', 'target' => '_blank']
-					) ?>
-				</td>
-				<td class="text-center" style="vertical-align: middle">
-					<?= Html::anchor(
-						$dir_docs_education . 'hop_46.01.03.pdf',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 01.02.2023 11:27
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> pdf',
-						['class' => 'btn btn-sm btn-info', 'target' => '_blank']
-					) ?>
-				</td>
-				<td class="text-center" style="vertical-align: middle">
-					<?= Html::anchor(
-						$dir_docs_education . 'practica_46.01.03.7z',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 02.02.2023 11:27
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> 7z',
-						[
-							'class' => 'btn btn-sm btn-success',
-							'style' => 'margin-bottom: .25em',
-							'target' => '_blank'
-						]
-					) ?>
-					<br>
-					<?= Html::anchor(
-						$dir_docs_education . 'rp_46.01.03.7z',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 02.02.2023 10:05
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> 7z',
-						[
-							'class' => 'btn btn-sm btn-success',
-							'style' => 'margin-bottom: .25em',
-							'target' => '_blank'
-						]
-					) ?>
-					<br>
-					<?= Html::anchor(
-						$dir_docs_education . 'gia_46.01.03.pdf',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 01.02.2023 15:05
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> pdf',
-						[
-							'style' => 'margin-bottom: .25em',
-							'class' => 'btn btn-sm btn-info',
-							'target' => '_blank'
-						]
-					) ?>
-				</td>
-				<td class="text-center" style="vertical-align: middle">
-					<?= Html::anchor(
-						$dir_docs_education . 'fos_46.01.03.7z',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 02.02.2023 10:05
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> 7z',
-						['class' => 'btn btn-sm btn-success']
-					) ?>
-				</td>
-				<td class="text-center" style="vertical-align: middle">
-					<?= Html::anchor(
-						$dir_docs_education . 'graf_46.01.03.pdf',
-						HTML::image(
-							$dir_img . 'signature.png',
-							[
-								'style' => 'max-width: 1.5em; margin-right: .5em',
-								'title' => 'Файл подписан простой электронной подписью
-Дата, время: 02.02.2023 11:27
-ФИО: Курбатов Владимир Леонидович
-Должность: первый заместитель директора
-Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
-							]
-						) . '<i class="far fa-file-pdf"></i> pdf',
-						['class' => 'btn btn-sm btn-info', 'target' => '_blank']
-					) ?>
-				</td>
-			</tr>
-		</table>
-	</div>
+	<h4>54.02.01 – Дизайн (по отраслям)</h4>
+	<ol>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'hop_54.02.01.pdf',
+				'ОПОП',
+				[
+					'target' => '_blank'
+				]
+			) ?>
+		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'up_54.02.01.pdf',
+				'Учебный план',
+				[
+					'target' => '_blank'
+				]
+			) ?>
+		</li>
+		<li>Рабочие программы дисциплин и ФОС</li>
+		<li>Программы практик и ФОС</li>
+		<li>ГИА и ФОС</li>
+		<!--<li>
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'rp_38.02.03.7z',
+				'Рабочие программы дисциплин ',
+				[
+					'target' => '_blank'
+				]
+			) */?>
+			и
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'fos_rp_38.02.03.7z',
+				' ФОС',
+				[
+					'target' => '_blank'
+				]
+			) */?>.
+		</li>-->
+		<!--<li>
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'practica_38.02.03.7z',
+				'Программы практик и ФОС',
+				[
+					'target' => '_blank'
+				]
+			) */?>
+		</li>-->
+		<!--<li>
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'gia_38.02.03.7z',
+				'ГИА и ФОС',
+				[
+					'target' => '_blank'
+				]
+			) */?>
+		</li>-->
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'kg_54.02.01.pdf',
+				'Календарный учебный график',
+				[
+					'target' => '_blank'
+				]
+			) ?>
+		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'dog_pp_54.02.01.pdf',
+				'Договор о практической подготовке',
+				[
+					'target' => '_blank'
+				]
+			) ?>
+		</li>
+		<li>Календарный план воспитательной работы</li>
+		<li>Рабочая программа воспитания</li>
+		<!--<li>
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'kplan_38.02.03.pdf',
+				'Календарный план воспитательной работы',
+				[
+					'target' => '_blank'
+				]
+			) */?>
+		</li>-->
+		<!--<li>
+			<?/*= Html::anchor(
+				$dir_docs_licensing . 'rp_vosp_38.02.03.pdf',
+				'Рабочая программа воспитания',
+				[
+					'target' => '_blank'
+				]
+			) */?>
+		</li>-->
+	</ol>
 </div>
