@@ -21,44 +21,45 @@
 				]
 			) ?>
 		</li>
-		<li>Рабочие программы дисциплин и ФОС</li>
-		<li>Программы практик и ФОС</li>
-		<li>ГИА и ФОС</li>
-		<!--<li>
-			<?/*= Html::anchor(
-				$dir_docs_licensing . 'rp_38.02.03.7z',
-				'Рабочие программы дисциплин ',
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'rp_54.02.01.7z',
+				'Рабочие программы дисциплин '
+			) ?>
+			и
+			<?= Html::anchor(
+				$dir_docs_education . 'fos_rp_54.02.01.7z',
+				' ФОС'
+			) ?>.
+		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'practica_54.02.01.7z',
+				'Программы практик'
+			) ?>
+			и
+			<?= Html::anchor(
+				$dir_docs_education . 'fos_practica_54.02.01.7z',
+				' ФОС'
+			) ?>.
+		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'gia_54.02.01.pdf',
+				'ГИА',
 				[
 					'target' => '_blank'
 				]
-			) */?>
+			) ?>
 			и
-			<?/*= Html::anchor(
-				$dir_docs_licensing . 'fos_rp_38.02.03.7z',
+			<?= Html::anchor(
+				$dir_docs_education . 'fos_gia_54.02.01.pdf',
 				' ФОС',
 				[
 					'target' => '_blank'
 				]
-			) */?>.
-		</li>-->
-		<!--<li>
-			<?/*= Html::anchor(
-				$dir_docs_licensing . 'practica_38.02.03.7z',
-				'Программы практик и ФОС',
-				[
-					'target' => '_blank'
-				]
-			) */?>
-		</li>-->
-		<!--<li>
-			<?/*= Html::anchor(
-				$dir_docs_licensing . 'gia_38.02.03.7z',
-				'ГИА и ФОС',
-				[
-					'target' => '_blank'
-				]
-			) */?>
-		</li>-->
+			) ?>.
+		</li>
 		<li>
 			<?= Html::anchor(
 				$dir_docs_education . 'kg_54.02.01.pdf',
@@ -80,22 +81,22 @@
 		<li>Календарный план воспитательной работы</li>
 		<li>Рабочая программа воспитания</li>
 		<!--<li>
-			<?/*= Html::anchor(
-				$dir_docs_licensing . 'kplan_38.02.03.pdf',
+			<? /*= Html::anchor(
+				$dir_docs_education . 'kplan_38.02.03.pdf',
 				'Календарный план воспитательной работы',
 				[
 					'target' => '_blank'
 				]
-			) */?>
+			) */ ?>
 		</li>-->
 		<!--<li>
-			<?/*= Html::anchor(
+			<? /*= Html::anchor(
 				$dir_docs_licensing . 'rp_vosp_38.02.03.pdf',
 				'Рабочая программа воспитания',
 				[
 					'target' => '_blank'
 				]
-			) */?>
+			) */ ?>
 		</li>-->
 	</ol>
 </div>
