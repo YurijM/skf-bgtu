@@ -96,5 +96,11 @@
 				]
 			) ?>
 		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'test.7z',
+				'Вопросы ФОС на тестирование'
+			) ?>
+		</li>
 	</ol>
 </div>
