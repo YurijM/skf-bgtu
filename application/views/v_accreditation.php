@@ -78,25 +78,23 @@
 				]
 			) ?>
 		</li>
-		<li>Календарный план воспитательной работы</li>
-		<li>Рабочая программа воспитания</li>
-		<!--<li>
-			<? /*= Html::anchor(
-				$dir_docs_education . 'kplan_38.02.03.pdf',
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'kplan_54.02.01.pdf',
 				'Календарный план воспитательной работы',
 				[
 					'target' => '_blank'
 				]
-			) */ ?>
-		</li>-->
-		<!--<li>
-			<? /*= Html::anchor(
-				$dir_docs_licensing . 'rp_vosp_38.02.03.pdf',
+			) ?>
+		</li>
+		<li>
+			<?= Html::anchor(
+				$dir_docs_education . 'rpvosp_54.02.01.pdf',
 				'Рабочая программа воспитания',
 				[
 					'target' => '_blank'
 				]
-			) */ ?>
-		</li>-->
+			) ?>
+		</li>
 	</ol>
 </div>
