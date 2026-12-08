@@ -1479,9 +1479,13 @@ dl {
 .licensing li {
 	margin: 0 0 5px 2em;
 }
-.licensing li a {
+.licensing li a, .licensing a {
 	color: #333 !important;
 	text-decoration: underline;
+}
+
+.licensing p {
+	text-indent: 1em;
 }
 
 /* Анкета - качество образования

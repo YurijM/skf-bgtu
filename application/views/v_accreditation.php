@@ -2,6 +2,12 @@
 	<h2 class="text-center"><?= $page_title ?></h2>
 
 	<h4>54.02.01 – Дизайн (по отраслям)</h4>
+	<p>
+		<?= Html::anchor(
+			$dir_docs_education . 'zayavlenie.7z',
+			'Заявление на аккредитацию'
+		) ?>
+	</p>
 	<ol>
 		<li>
 			<?= Html::anchor(
