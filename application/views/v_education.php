@@ -456,10 +456,10 @@
 			</tr>
 
 			<tr>
-				<td class="text-center" itemprop="eduCode">08.03.01</td>
-				<td itemprop="eduName">Строительство</td>
-				<td itemprop="eduProf">Промышленное и гражданское строительство (2023-2026)</td>
-				<td class="text-center" itemprop="eduForm">Очная</td>
+				<td class="text-center" rowspan="4" itemprop="eduCode">08.03.01</td>
+				<td rowspan="4" itemprop="eduName">Строительство</td>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2023)</td>
+				<td class="text-center" rowspan="4" itemprop="eduForm">Очная</td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_08.03.01o.pdf',
@@ -481,7 +481,7 @@
 						]
 					) ?>
 				</td>
-				<td rowspan="3" class="text-center">
+				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'hop_08.03.01_o21-23.pdf',
 						HTML::image(
@@ -503,13 +503,13 @@
 				</td>
 				<td>
 					<?= Html::anchor(
-						$dir_docs_education . 'rp_08.03.01_o21-23.7z',
+						$dir_docs_education . 'rp_08.03.01_o23.7z',
 						HTML::image(
 							$dir_img . 'signature.png',
 							[
 								'style' => 'max-width: 1.5em; margin-right: .5em',
 								'title' => 'Файл подписан простой электронной подписью
-Дата: 01.09.2023 15:05
+Дата: 01.09.2023
 ФИО: Курбатов Владимир Леонидович
 Должность: первый заместитель директора
 Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
@@ -521,7 +521,7 @@
 						]
 					) ?>
 				</td>
-				<td rowspan=16 class="text-center">
+				<td rowspan=22 class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'graf_vo.pdf',
 						HTML::image(
@@ -576,41 +576,94 @@
 			</tr>
 
 			<tr>
-				<td class="text-center" itemprop="eduCode">08.03.01</td>
-				<td itemprop="eduName">Строительство</td>
-				<td itemprop="eduProf">Промышленное и гражданское строительство (2022-2026)</td>
-				<td class="text-center" itemprop="eduForm">Заочная</td>
-				<td class="text-center">
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2024)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
 					<?= Html::anchor(
-						$dir_docs_education . 'up_08.03.01z.pdf',
+						$dir_docs_education . 'rp_08.03.01_o24.7z',
 						HTML::image(
 							$dir_img . 'signature.png',
 							[
 								'style' => 'max-width: 1.5em; margin-right: .5em',
 								'title' => 'Файл подписан простой электронной подписью
-Дата: 25.05.2022
-ФИО: Глаголев Сергей Николаевич
-Должность: ректор
-Уникальный ключ: 2c649776ce03da0494ed73c86a12c16e'
+Дата: 01.09.2024
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
 							]
-						) . '<i class="far fa-file-pdf"></i> pdf',
+						) . '<i class="far fa-file-pdf"></i> 7z',
 						[
 							'class' => 'btn btn-sm btn-info',
-							'itemprop' => 'educationPlan',
-							'target' => '_blank'
+							'itemprop' => 'educationRpd'
 						]
 					) ?>
 				</td>
-				<td></td>
-				<td></td>
-				<td></td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
 			</tr>
 
 			<tr>
-				<td class="text-center" itemprop="eduCode">08.03.01</td>
-				<td itemprop="eduName">Строительство</td>
-				<td itemprop="eduProf">Промышленное и гражданское строительство (2022-2026)</td>
-				<td class="text-center" itemprop="eduForm">Очно-заочная</td>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2025)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_o25.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2025
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+			</tr>
+
+			<tr>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2026)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_o26.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2026
+ФИО: Шумилова Евгения Юрьевна
+Должность: и.о. директора
+Уникальный ключ: 78967bf71b0ee9735522b9b9d5c6d63f10101171'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+			</tr>
+
+			<tr>
+				<td class="text-center" rowspan="4" itemprop="eduCode">08.03.01</td>
+				<td itemprop="eduName" rowspan="4">Строительство</td>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2023)</td>
+				<td class="text-center" rowspan="4" itemprop="eduForm">Очно-заочная</td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_08.03.01oz.pdf',
@@ -632,6 +685,7 @@
 						]
 					) ?>
 				</td>
+				<td class="text-center"></td>
 				<!--<td class="text-center">
 					<? /*= Html::anchor(
 						$dir_docs_education . 'hop_08.03.01_oz21-23.pdf',
@@ -651,7 +705,7 @@
 				</td>-->
 				<td class="text-center">
 					<?= Html::anchor(
-						$dir_docs_education . 'rp_08.03.01_oz21-23.7z',
+						$dir_docs_education . 'rp_08.03.01_oz23.7z',
 						HTML::image(
 							$dir_img . 'signature.png',
 							[
@@ -693,11 +747,127 @@
 			</tr>
 
 			<tr>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2024)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_oz24.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2024
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+			</tr>
+
+			<tr>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2025)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_oz25.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2025
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+			</tr>
+
+			<tr>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2026)</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_oz26.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2026
+ФИО: Шумилова Евгения Юрьевна
+Должность: и.о. директора
+Уникальный ключ: 78967bf71b0ee9735522b9b9d5c6d63f10101171'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
+				<td class="text-center"></td>
+				<td class="text-center"></td>
+			</tr>
+
+			<tr>
+				<td class="text-center" itemprop="eduCode">08.03.01</td>
+				<td itemprop="eduName">Строительство</td>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2022-2026)</td>
+				<td class="text-center" itemprop="eduForm">Заочная</td>
+				<td class="text-center">
+					<?= Html::anchor(
+						$dir_docs_education . 'up_08.03.01z.pdf',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 25.05.2022
+ФИО: Глаголев Сергей Николаевич
+Должность: ректор
+Уникальный ключ: 2c649776ce03da0494ed73c86a12c16e'
+							]
+						) . '<i class="far fa-file-pdf"></i> pdf',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationPlan',
+							'target' => '_blank'
+						]
+					) ?>
+				</td>
+				<td></td>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+
+			<tr>
 				<td class="text-center" rowspan="4" itemprop="eduCode">09.03.01</td>
 				<td itemprop="eduName" rowspan="4">Информатика и вычислительная техника</td>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2023-2024)</td>
 				<td class="text-center" rowspan="4" itemprop="eduForm">Очная</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_09.03.01_o23.pdf',
 						HTML::image(
@@ -718,7 +888,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'hop_09.03.01_o23.pdf',
 						HTML::image(
@@ -795,8 +965,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2024-2025)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_o24.7z',
@@ -823,8 +991,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2025-2026)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_o25.7z',
@@ -851,8 +1017,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2026-2027)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_o26.7z',
@@ -882,14 +1046,14 @@
 				<td rowspan="5" itemprop="eduName">Информатика и вычислительная техника</td>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2022-2023)</td>
 				<td class="text-center" rowspan="5" itemprop="eduForm">Заочная</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_09.03.01_z19-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
 						['class' => 'btn btn-sm btn-info', 'target' => '_blank']
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="5">
 					<?= Html::anchor(
 						$dir_docs_education . 'hop_09.03.01_z19-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
@@ -947,8 +1111,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2023-2024)</td>
-				<td class="text-center"></td>
-				<td></td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_z23.7z',
@@ -975,8 +1137,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2024-2025)</td>
-				<td class="text-center"></td>
-				<td></td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_z24.7z',
@@ -997,14 +1157,10 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td itemprop="eduProf">Вычислительные машины, комплексы, системы и сети (2025-2026)</td>
-				<td class="text-center"></td>
-				<td></td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_z25.7z',
@@ -1048,7 +1204,6 @@
 						['class' => 'btn btn-sm btn-info', 'target' => '_blank']
 					) ?>
 				</td>
-				<td></td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_09.03.01_z26.7z',
