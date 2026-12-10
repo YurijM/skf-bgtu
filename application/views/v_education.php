@@ -460,7 +460,7 @@
 				<td rowspan="4" itemprop="eduName">Строительство</td>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2023)</td>
 				<td class="text-center" rowspan="4" itemprop="eduForm">Очная</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_08.03.01o.pdf',
 						HTML::image(
@@ -481,7 +481,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'hop_08.03.01_o21-23.pdf',
 						HTML::image(
@@ -542,7 +542,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'um_08.03.01_o21-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
@@ -555,7 +555,7 @@
 				</td>
 				<td class="text-center">
 					<?= Html::anchor(
-						$dir_docs_education . 'prac_08.03.01_o21-23.7z',
+						$dir_docs_education . 'practica_08.03.01_o23.7z',
 						HTML::image(
 							$dir_img . 'signature.png',
 							[
@@ -577,8 +577,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2024)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_o24.7z',
@@ -600,13 +598,10 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2025)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_o25.7z',
@@ -628,13 +623,10 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2026)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_o26.7z',
@@ -656,7 +648,6 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
@@ -664,7 +655,7 @@
 				<td itemprop="eduName" rowspan="4">Строительство</td>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2023)</td>
 				<td class="text-center" rowspan="4" itemprop="eduForm">Очно-заочная</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'up_08.03.01oz.pdf',
 						HTML::image(
@@ -685,7 +676,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center"></td>
+				<td class="text-center" rowspan="4"></td>
 				<!--<td class="text-center">
 					<? /*= Html::anchor(
 						$dir_docs_education . 'hop_08.03.01_oz21-23.pdf',
@@ -723,16 +714,16 @@
 						]
 					) ?>
 				</td>
-				<td></td>
+				<td class="text-center" rowspan="4"></td>
 				<td class="text-center">
 					<?= Html::anchor(
-						$dir_docs_education . 'prac_08.03.01_oz21-23.7z',
+						$dir_docs_education . 'practica_08.03.01_oz23.7z',
 						HTML::image(
 							$dir_img . 'signature.png',
 							[
 								'style' => 'max-width: 1.5em; margin-right: .5em',
 								'title' => 'Файл подписан простой электронной подписью
-Дата: 01.09.2023 11:11
+Дата: 01.09.2023
 ФИО: Курбатов Владимир Леонидович
 Должность: первый заместитель директора
 Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
@@ -748,8 +739,6 @@
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2024)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_oz24.7z',
@@ -771,13 +760,10 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2025)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_oz25.7z',
@@ -799,13 +785,10 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td itemprop="eduProf">Промышленное и гражданское строительство (2026)</td>
-				<td class="text-center"></td>
-				<td class="text-center"></td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_oz26.7z',
@@ -827,13 +810,12 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
 				<td class="text-center" itemprop="eduCode">08.03.01</td>
 				<td itemprop="eduName">Строительство</td>
-				<td itemprop="eduProf">Промышленное и гражданское строительство (2022-2026)</td>
+				<td itemprop="eduProf">Промышленное и гражданское строительство (2022)</td>
 				<td class="text-center" itemprop="eduForm">Заочная</td>
 				<td class="text-center">
 					<?= Html::anchor(
@@ -857,9 +839,47 @@
 					) ?>
 				</td>
 				<td></td>
+				<td>
+					<?= Html::anchor(
+						$dir_docs_education . 'rp_08.03.01_z22.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2025
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'educationRpd'
+						]
+					) ?>
+				</td>
 				<td></td>
-				<td></td>
-				<td></td>
+				<td class="text-center">
+					<?= Html::anchor(
+						$dir_docs_education . 'practica_08.03.01_z22.7z',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2023
+ФИО: Курбатов Владимир Леонидович
+Должность: первый заместитель директора
+Уникальный ключ: 5f9e5d79cd1555bedbf271ba7dddc82b7348723b'
+							]
+						) . '<i class="far fa-file-pdf"></i> 7z',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'eduPr'
+						]
+					) ?>
+				</td>
 			</tr>
 
 			<tr>
@@ -929,7 +949,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
 						$dir_docs_education . 'um_09.03.01_o23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
@@ -986,7 +1006,6 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
@@ -1012,7 +1031,6 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
@@ -1037,7 +1055,6 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center"></td>
 				<td class="text-center"></td>
 			</tr>
 
@@ -1085,7 +1102,7 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center">
+				<td class="text-center" rowspan="5">
 					<?= Html::anchor(
 						$dir_docs_education . 'um_09.03.01_z19-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
@@ -1132,7 +1149,6 @@
 					) ?>
 				</td>
 				<td class="text-center"></td>
-				<td class="text-center"></td>
 			</tr>
 
 			<tr>
@@ -1157,6 +1173,7 @@
 						]
 					) ?>
 				</td>
+				<td class="text-center"></td>
 			</tr>
 
 			<tr>
@@ -1181,7 +1198,6 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center"></td>
 				<td class="text-center"></td>
 			</tr>
 
@@ -1224,7 +1240,6 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center"></td>
 				<td class="text-center"></td>
 			</tr>
 
