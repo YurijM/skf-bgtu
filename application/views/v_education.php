@@ -451,7 +451,7 @@
 				<th>Описание образовательной программы</th>
 				<th>Рабочие программы</th>
 				<th>Календарный учебный график</th>
-				<th>Учебные материалы, разработанные для обеспечения образовательного процесса</th>
+				<th>Методические и иные документы, разработанные образовательной организацией</th>
 				<th>Рабочие программы практик</th>
 			</tr>
 
@@ -733,7 +733,27 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center" rowspan="4"></td>
+				<td class="text-center" rowspan="4">
+					<?= Html::anchor(
+						$dir_docs_education . 'hop_08.03.01_oz21-23.pdf',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2026
+ФИО: Шумилова Евгения Юрьевна
+Должность: и.о. директора
+Уникальный ключ: 78967bf71b0ee9735522b9b9d5c6d63f10101171'
+							]
+						) . '<i class="far fa-file-pdf"></i> pdf',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'opMain',
+							'target' => '_blank'
+						]
+					) ?>
+				</td>
 				<!--<td class="text-center">
 					<? /*= Html::anchor(
 						$dir_docs_education . 'hop_08.03.01_oz21-23.pdf',
@@ -771,7 +791,17 @@
 						]
 					) ?>
 				</td>
-				<td class="text-center" rowspan="4"></td>
+				<td class="text-center" rowspan="4">
+					<?= Html::anchor(
+						$dir_docs_education . 'um_08.03.01_oz21-23.pdf',
+						'<i class="far fa-file-pdf"></i> pdf',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'methodology',
+							'target' => '_blank'
+						]
+					) ?>
+				</td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'practica_08.03.01_oz23.7z',
@@ -952,7 +982,27 @@
 						]
 					) ?>
 				</td>
-				<td></td>
+				<td class="text-center">
+					<?= Html::anchor(
+						$dir_docs_education . 'hop_08.03.01_z21-23.pdf',
+						HTML::image(
+							$dir_img . 'signature.png',
+							[
+								'style' => 'max-width: 1.5em; margin-right: .5em',
+								'title' => 'Файл подписан простой электронной подписью
+Дата: 01.09.2026
+ФИО: Шумилова Евгения Юрьевна
+Должность: и.о. директора
+Уникальный ключ: 78967bf71b0ee9735522b9b9d5c6d63f10101171'
+							]
+						) . '<i class="far fa-file-pdf"></i> pdf',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'opMain',
+							'target' => '_blank'
+						]
+					) ?>
+				</td>
 				<td>
 					<?= Html::anchor(
 						$dir_docs_education . 'rp_08.03.01_z22.7z',
@@ -973,7 +1023,17 @@
 						]
 					) ?>
 				</td>
-				<td></td>
+				<td class="text-center">
+					<?= Html::anchor(
+						$dir_docs_education . 'um_08.03.01_z21-23.pdf',
+						'<i class="far fa-file-pdf"></i> pdf',
+						[
+							'class' => 'btn btn-sm btn-info',
+							'itemprop' => 'methodology',
+							'target' => '_blank'
+						]
+					) ?>
+				</td>
 				<td class="text-center">
 					<?= Html::anchor(
 						$dir_docs_education . 'practica_08.03.01_z22.7z',
@@ -1065,7 +1125,7 @@
 				</td>
 				<td class="text-center" rowspan="4">
 					<?= Html::anchor(
-						$dir_docs_education . 'um_09.03.01_o23.pdf',
+						$dir_docs_education . 'um_09.03.01_o21-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
 						[
 							'class' => 'btn btn-sm btn-info',
@@ -1274,7 +1334,7 @@
 				</td>
 				<td class="text-center" rowspan="5">
 					<?= Html::anchor(
-						$dir_docs_education . 'um_09.03.01_z19-23.pdf',
+						$dir_docs_education . 'um_09.03.01_z21-23.pdf',
 						'<i class="far fa-file-pdf"></i> pdf',
 						[
 							'class' => 'btn btn-sm btn-info',
