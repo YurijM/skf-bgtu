@@ -17,18 +17,11 @@
 					<th>по договорам об образовании за счет средств физических и (или) юридических лиц (тыс. руб.)</th>
 				</tr>
 				<tr>
-					<td class="text-center">2023</td>
-					<td class="text-center" itemprop="finBFVolume">12857.4</td>
+					<td class="text-center">2025</td>
+					<td class="text-center" itemprop="finBFVolume">13489.5</td>
 					<td class="text-center" itemprop="finBRVolume">0</td>
 					<td class="text-center" itemprop="finBMVolume">0</td>
-					<td class="text-center" itemprop="finPVolume">28657.7</td>
-				</tr>
-				<tr>
-					<td class="text-center">2024</td>
-					<td class="text-center" itemprop="finBFVolume">13808.6</td>
-					<td class="text-center" itemprop="finBRVolume">0</td>
-					<td class="text-center" itemprop="finBMVolume">0</td>
-					<td class="text-center" itemprop="finPVolume">29554.3</td>
+					<td class="text-center" itemprop="finPVolume">35932.5</td>
 				</tr>
 			</table>
 		</div>
@@ -45,10 +38,10 @@
 					<th>Расходованные финансовые и материальные средств</th>
 				</tr>
 				<tr>
-					<td class="text-center" itemprop="finYear">2023</td>
+					<td class="text-center" itemprop="finYear">2025</td>
 					<td class="text-center">
 						<?= Html::anchor(
-							$dir_docs_financial_activity . 'dohod23.pdf',
+							$dir_docs_financial_activity . 'dohod.pdf',
 							'Поступившие средства',
 							[
 								'target' => '_blank',
@@ -58,30 +51,7 @@
 					</td>
 					<td class="text-center">
 						<?= Html::anchor(
-							$dir_docs_financial_activity . 'rashod23.pdf',
-							'Расходованные средства',
-							[
-								'target' => '_blank',
-								'itemprop' => 'finRas'
-							]
-						) ?>
-					</td>
-				</tr>
-				<tr>
-					<td class="text-center" itemprop="finYear">2024</td>
-					<td class="text-center">
-						<?= Html::anchor(
-							$dir_docs_financial_activity . 'dohod24.pdf',
-							'Поступившие средства',
-							[
-								'target' => '_blank',
-								'itemprop' => 'finPost'
-							]
-						) ?>
-					</td>
-					<td class="text-center">
-						<?= Html::anchor(
-							$dir_docs_financial_activity . 'rashod24.pdf',
+							$dir_docs_financial_activity . 'rashod.pdf',
 							'Расходованные средства',
 							[
 								'target' => '_blank',
@@ -105,7 +75,7 @@
 				[
 					'style' => 'max-width: 1em',
 					'title' => 'Файл подписан простой электронной подписью
-Дата, время: 17.06.2025 09:17
+Дата, время: 18.02.2026
 ФИО: Глаголев Сергей Николаевич
 Должность: ректор
 Уникальный ключ: 4A5CD56EE43BA57E4F83E48C48420AD83'
